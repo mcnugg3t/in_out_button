@@ -158,6 +158,10 @@ answer. Never a cleaning build beside a running exe; verify builds with
 `ClaudeRefreshAuto` (true), hand-edited in
 `%APPDATA%\InOutButton\settings.json`.
 
+## Note (2026-12-13): Antigravity added to `sync-machine.ps1`
+
+`persistent-memory/agent-cooperation/agent-setup/sync-machine.ps1` now runs `install.py --client antigravity` alongside `claude` and `codex`, installing Antigravity's split global rules, 32 skills, and `persistent-memory-tools` plugin under `~/.gemini/config/`. No C# code change or `InOutButton.exe` rebuild was needed (`Form1.cs` already calls `sync-machine.ps1` at the end of Sign in). Updated `README.md` and `CLAUDE.md`.
+
 ## Routing
 
 Rows for every model that touched this task are in persistent-memory's
